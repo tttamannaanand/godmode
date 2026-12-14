@@ -65,6 +65,7 @@ Tags: 💰 pays you · 🆓 free · ✈️ travel · 🇮🇳 India-friendly · 
 | [Amgen Scholars](https://amgenscholars.com/) | Summer research at top universities in the US, Europe and Asia | 💰 ✈️ ⏰ |
 | [OIST Research Internship](https://www.oist.jp/research-internship) | Research in Okinawa, Japan, travel and housing covered | ✈️ 💰 🌍 |
 | [EPFL Summer@EPFL](https://summer.epfl.ch/) | A 3-month CS research internship in Switzerland | ✈️ 💰 🌍 ⏰ |
+| [Insurab: What Fully Funded Scholarships Really Cover](https://insurab.com/what-fully-funded-scholarships-cover/) | A data study of 60 fully funded scholarships: only 9 listed tuition, stipend, flights, housing and health insurance | Free, worldwide |
 
 ## 🏆 Competitions with weird prizes
 
@@ -91,7 +92,6 @@ Tags: 💰 pays you · 🆓 free · ✈️ travel · 🇮🇳 India-friendly · 
 | [CTFtime](https://ctftime.org/) | A calendar of every CTF competition worldwide | 🆓 🌍 |
 | [TryHackMe](https://tryhackme.com/) | Browser-based hacking labs; many rooms are free | 🆓 🌍 |
 | [Cryptopals](https://cryptopals.com/) | Break real cryptography, one challenge at a time | 🆓 🌍 |
-
 ## 🛠 Learn by building the whole thing
 
 | Unlock | What you get | Tags |
