@@ -34,10 +34,10 @@ Tags: 💰 pays you · 🆓 free · ✈️ travel · 🇮🇳 India-friendly · 
 |---|---|---|
 | [Google Summer of Code](https://summerofcode.withgoogle.com/) | A stipend to spend ~12 weeks coding for an open-source org, with a mentor | 💰 🌍 ⏰ |
 | [Outreachy](https://www.outreachy.org/) | Paid remote internships in open source for people underrepresented in tech | 💰 🌍 ⏰ |
-| [LFX Mentorship](https://mentorship.lfx.linuxfoundation.org/) | Paid mentorships on Linux Foundation projects (Kubernetes, etc.) | 💰 🌍 |
-| [MLH Fellowship](https://fellowship.mlh.io/) | A 12-week remote fellowship on real open-source code, with a stipend | 💰 🌍 |
+| [LFX Mentorship](https://mentorship.linuxfoundation.org/) | Paid mentorships on Linux Foundation projects (Kubernetes, etc.) | 💰 🌍 |
+| [MLH Fellowship](https://fellowship.mlh.com/) | A 12-week remote fellowship on real open-source code, with a stipend | 💰 🌍 |
 | [Summer of Bitcoin](https://www.summerofbitcoin.org/) | Paid summer internships on Bitcoin open-source projects | 💰 🌍 ⏰ |
-| [Season of KDE](https://season.kde.org/) | A mentored first project in the KDE desktop world | 🆓 🌍 |
+| [Season of KDE](https://mentorship.kde.org/sok/) | A mentored first project in the KDE desktop world | 🆓 🌍 |
 | [Google Summer of Code archive](https://summerofcode.withgoogle.com/archive) | Past projects; read these to see what gets accepted | 🆓 |
 
 ## 🆓 Free pro tools with a student email
@@ -45,7 +45,7 @@ Tags: 💰 pays you · 🆓 free · ✈️ travel · 🇮🇳 India-friendly · 
 | Unlock | What you get | Tags |
 |---|---|---|
 | [GitHub Student Developer Pack](https://education.github.com/pack) | Copilot, a free domain, cloud credits and 80+ tools. Start here | 🆓 🌍 |
-| [JetBrains for students](https://www.jetbrains.com/community/education/) | Every JetBrains IDE free | 🆓 🌍 |
+| [JetBrains for students](https://www.jetbrains.com/academy/student-pack/) | Every JetBrains IDE free | 🆓 🌍 |
 | [Figma for Education](https://www.figma.com/education/) | Figma Professional free | 🆓 🌍 |
 | [Notion for students](https://www.notion.com/product/notion-for-education) | Notion Plus free | 🆓 🌍 |
 | [Autodesk Education](https://www.autodesk.com/education/edu-software/overview) | Fusion, Maya, AutoCAD and more, free | 🆓 🌍 |
@@ -60,7 +60,7 @@ Tags: 💰 pays you · 🆓 free · ✈️ travel · 🇮🇳 India-friendly · 
 | [Mitacs Globalink Research Internship](https://www.mitacs.ca/our-programs/globalink-research-internship-students/) | 12 weeks of research at a Canadian university, travel paid | ✈️ 💰 🇮🇳 ⏰ |
 | [DAAD scholarship database](https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/) | Search every funded research and study scholarship in Germany | ✈️ 💰 🌍 |
 | [Indian Academies' Summer Research Fellowship](https://www.ias.ac.in/) | Two months in a top Indian lab, with a stipend | 💰 🇮🇳 ⏰ |
-| [NSF REU sites](https://www.nsf.gov/crssprgm/reu/reu_search.jsp) | Paid summer research across the US (US students) | 💰 ⏰ |
+| [NSF REU sites](https://www.nsf.gov/funding/initiatives/reu/search) | Paid summer research across the US (US students) | 💰 ⏰ |
 | [Caltech SURF](https://sfp.caltech.edu/undergraduate-research/programs/surf) | Summer research at Caltech, with a stipend | 💰 ✈️ ⏰ |
 | [Amgen Scholars](https://amgenscholars.com/) | Summer research at top universities in the US, Europe and Asia | 💰 ✈️ ⏰ |
 | [OIST Research Internship](https://www.oist.jp/research-internship) | Research in Okinawa, Japan, travel and housing covered | ✈️ 💰 🌍 |
